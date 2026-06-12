@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Концептуальний редизайн сайту СКБ Електронмаш — українського виробника систем протипожежної безпеки.">
+  <meta name="theme-color" content="#111314">
+  <title>Електронмаш — системи протипожежної безпеки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"><span></span><span></span><span></span></div>
+    <p>Система готова</p>
+  </div>
+
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Електронмаш — на головну">
+      <span class="brand-symbol">
+        <img src="assets/logo.png" alt="">
+      </span>
+      <span class="brand-copy">
+        <strong>Електронмаш</strong>
+        <small>fire safety engineering</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Головна навігація">
+      <a href="#solutions">Рішення</a>
+      <a href="#systems">Системи</a>
+      <a href="#products">Обладнання</a>
+      <a href="#company">Компанія</a>
+      <a href="#documents">Документація</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+380372581064">
+        <span class="status-dot"></span>
+        (0372) 58 10 64
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <nav>
+      <a href="#solutions">Рішення</a>
+      <a href="#systems">Системи</a>
+      <a href="#products">Обладнання</a>
+      <a href="#company">Компанія</a>
+      <a href="#documents">Документація</a>
+    </nav>
+    <a class="mobile-phone" href="tel:+380372581064">(0372) 58 10 64</a>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-scan" aria-hidden="true"></div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>01</span> Українська інженерія з 1991 року</p>
+        <h1>Реагуємо раніше, <em>ніж вогонь.</em></h1>
+        <p class="hero-lead">
+          Проєктуємо і виробляємо професійні системи протипожежної безпеки:
+          від першого сигналу до централізованого керування об'єктом.
+        </p>
+        <div class="hero-actions">
+          <button class="button button-primary open-consultation" type="button">
+            Підібрати систему
+            <span aria-hidden="true">↗</span>
+          </button>
+          <a class="text-link" href="#systems">Дивитися каталог <span>↓</span></a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>1991</strong><span>рік заснування</span></div>
+          <div><strong>3</strong><span>країни сертифікації</span></div>
+          <div><strong>360°</strong><span>цикл виробництва</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Обладнання системи пожежної сигналізації">
+        <div class="radar">
+          <span class="radar-ring ring-one"></span>
+          <span class="radar-ring ring-two"></span>
+          <span class="radar-ring ring-three"></span>
+          <span class="radar-line"></span>
+        </div>
+        <div class="product-orbit product-main">
+          <img src="assets/varta-832.jpg" alt="Прилад пожежної сигналізації Варта">
+        </div>
+        <div class="product-orbit product-detector">
+          <img src="assets/cv1515.jpg" alt="Адресний пожежний сповіщувач CV1515">
+        </div>
+        <div class="system-label label-panel">
+          <i></i>
+          <span>Контрольна панель</span>
+          <b>ONLINE</b>
+        </div>
+        <div class="system-label label-sensor">
+          <i></i>
+          <span>Детектор CV1515</span>
+          <b>NO ALARM</b>
+        </div>
+        <div class="signal-card">
+          <span class="signal-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2v3M4.93 4.93l2.12 2.12M2 12h3m14 0h3m-2.93-7.07-2.12 2.12M8 17h8m-7 4h6M8.5 13.5a5 5 0 1 1 7 0L14 15H10l-1.5-1.5Z"/>
+            </svg>
+          </span>
+          <span><small>Стан мережі</small><strong>Усі вузли активні</strong></span>
+        </div>
+      </div>
+
+      <div class="hero-side-note">
+        <span>СКБ / 58018</span>
+        <span>Чернівці, Україна</span>
+      </div>
+    </section>
+
+    <section class="trust-line" aria-label="Ключові переваги">
+      <div><span>01</span> Власне R&amp;D</div>
+      <div><span>02</span> Українське виробництво</div>
+      <div><span>03</span> Сертифікована продукція</div>
+      <div><span>04</span> Сервісна підтримка</div>
+    </section>
+
+    <section class="selector section" id="solutions">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span> Розумний підбір</p>
+        <h2>Знайдемо систему під <em>ваш об'єкт</em></h2>
+        <p>Три короткі кроки замість десятків сторінок технічного каталогу.</p>
+      </div>
+
+      <div class="selector-shell reveal">
+        <div class="selector-progress">
+          <div class="progress-meta">
+            <span>Конфігуратор системи</span>
+            <strong><b id="stepNumber">1</b> / 3</strong>
+          </div>
+          <div class="progress-track"><i id="progressBar"></i></div>
+        </div>
+
+        <form id="systemSelector">
+          <fieldset class="selector-step is-active" data-step="1">
+            <legend>Який об'єкт потрібно захистити?</legend>
+            <div class="option-grid option-grid-four">
+              <label class="choice-card">
+                <input type="radio" name="object" value="business" checked>
+                <span class="choice-icon">01</span>
+                <strong>Офіс / бізнес</strong>
+                <small>Магазини, ресторани, офіси</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="object" value="residential">
+                <span class="choice-icon">02</span>
+                <strong>Житловий</strong>
+                <small>Будинки та комплекси</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="object" value="industrial">
+                <span class="choice-icon">03</span>
+                <strong>Промисловий</strong>
+                <small>Цехи, склади, виробництво</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="object" value="critical">
+                <span class="choice-icon">04</span>
+                <strong>Критичний</strong>
+                <small>Інфраструктура та великі об'єкти</small>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="selector-step" data-step="2">
+            <legend>Оберіть масштаб системи</legend>
+            <div class="option-grid option-grid-three">
+              <label class="choice-card">
+                <input type="radio" name="scale" value="small" checked>
+                <span class="choice-icon">S</span>
+                <strong>Компактна</strong>
+                <small>До 50 приміщень</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="scale" value="medium">
+                <span class="choice-icon">M</span>
+                <strong>Середня</strong>
+                <small>Один або кілька корпусів</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="scale" value="large">
+                <span class="choice-icon">L</span>
+                <strong>Масштабна</strong>
+                <small>Розподілена інфраструктура</small>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="selector-step" data-step="3">
+            <legend>Які функції є пріоритетними?</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="feature" value="address" checked><span>Точна адреса спрацювання</span></label>
+              <label><input type="checkbox" name="feature" value="voice"><span>Голосове оповіщення</span></label>
+              <label><input type="checkbox" name="feature" value="monitoring"><span>Віддалений моніторинг</span></label>
+              <label><input type="checkbox" name="feature" value="automation"><span>Керування автоматикою</span></label>
+            </div>
+          </fieldset>
+
+          <div class="selector-result" id="selectorResult">
+            <div class="result-image">
+              <img id="resultImage" src="assets/cv1500.jpg" alt="">
+            </div>
+            <div class="result-copy">
+              <p class="mini-label">Рекомендоване рішення</p>
+              <h3 id="resultTitle">Адресна система CV1500</h3>
+              <p id="resultText">Гнучка система для комерційних і житлових об'єктів середнього масштабу.</p>
+              <ul id="resultFeatures"></ul>
+              <button class="button button-primary open-consultation" type="button">Отримати проєкт рішення <span>↗</span></button>
+            </div>
+          </div>
+
+          <div class="selector-controls">
+            <button class="button button-ghost" id="prevStep" type="button" disabled>Назад</button>
+            <button class="button button-dark" id="nextStep" type="button">Далі <span>→</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="systems section section-dark" id="systems">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>03</span> Флагманські системи</p>
+          <h2>Одна екосистема.<br><em>Різний масштаб.</em></h2>
+        </div>
+        <p>Від компактного бізнес-об'єкта до розподіленого комплексу: обладнання, програмне забезпечення та підтримка від одного виробника.</p>
+      </div>
+
+      <div class="systems-grid">
+        <article class="system-card featured reveal">
+          <div class="card-top">
+            <span class="system-index">A / 01</span>
+            <span class="system-badge">Флагман</span>
+          </div>
+          <div class="system-photo"><img src="assets/cv2000.jpg" alt="Адресна система пожежної сигналізації CV2000"></div>
+          <div class="system-content">
+            <h3>CV2000</h3>
+            <p>Масштабована адресна платформа для великих і технічно складних об'єктів.</p>
+            <div class="spec-row"><span>Тип</span><strong>Адресна</strong></div>
+            <div class="spec-row"><span>Масштаб</span><strong>Enterprise</strong></div>
+            <button class="system-more" type="button" data-system="CV2000">Переглянути систему <span>↗</span></button>
+          </div>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top">
+            <span class="system-index">A / 02</span>
+            <span class="system-badge quiet">Гнучка</span>
+          </div>
+          <div class="system-photo"><img src="assets/cv1500.jpg" alt="Адресна система пожежної сигналізації CV1500"></div>
+          <div class="system-content">
+            <h3>CV1500</h3>
+            <p>Збалансоване адресне рішення для комерційних, житлових та громадських об'єктів.</p>
+            <div class="spec-row"><span>Тип</span><strong>Адресна</strong></div>
+            <div class="spec-row"><span>Масштаб</span><strong>Business</strong></div>
+            <button class="system-more" type="button" data-system="CV1500">Переглянути систему <span>↗</span></button>
+          </div>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top">
+            <span class="system-index">A / 03</span>
+            <span class="system-badge quiet">Надійна</span>
+          </div>
+          <div class="system-photo"><img src="assets/varta-address.jpg" alt="Адресна система Варта-Адрес"></div>
+          <div class="system-content">
+            <h3>Варта-Адрес</h3>
+            <p>Перевірена адресна система з широким набором сумісних компонентів.</p>
+            <div class="spec-row"><span>Тип</span><strong>Адресна</strong></div>
+            <div class="spec-row"><span>Масштаб</span><strong>Universal</strong></div>
+            <button class="system-more" type="button" data-system="Варта-Адрес">Переглянути систему <span>↗</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="catalog section" id="products">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>04</span> Каталог обладнання</p>
+        <h2>Усе, що потрібно системі.<br><em>В одному контурі.</em></h2>
+      </div>
+
+      <div class="catalog-layout reveal">
+        <div class="catalog-tabs" role="tablist" aria-label="Категорії обладнання">
+          <button class="catalog-tab is-active" type="button" data-category="address">
+            <span>01</span><strong>Адресні системи</strong><i>12 рішень</i>
+          </button>
+          <button class="catalog-tab" type="button" data-category="control">
+            <span>02</span><strong>Прилади керування</strong><i>08 рішень</i>
+          </button>
+          <button class="catalog-tab" type="button" data-category="detectors">
+            <span>03</span><strong>Сповіщувачі</strong><i>24 рішення</i>
+          </button>
+          <button class="catalog-tab" type="button" data-category="voice">
+            <span>04</span><strong>Оповіщення</strong><i>06 рішень</i>
+          </button>
+          <button class="catalog-tab" type="button" data-category="monitoring">
+            <span>05</span><strong>Моніторинг</strong><i>09 рішень</i>
+          </button>
+        </div>
+
+        <div class="catalog-preview" id="catalogPreview">
+          <div class="catalog-visual">
+            <img id="catalogImage" src="assets/cv1515.jpg" alt="Компоненти адресної системи">
+            <span class="hotspot hotspot-one"></span>
+            <span class="hotspot hotspot-two"></span>
+          </div>
+          <div class="catalog-copy">
+            <p class="mini-label" id="catalogCode">CAT / 01</p>
+            <h3 id="catalogTitle">Адресні системи</h3>
+            <p id="catalogText">Точне визначення точки спрацювання, масштабування та повний контроль стану кожного пристрою.</p>
+            <ul id="catalogList">
+              <li>Контрольні панелі</li>
+              <li>Адресні сповіщувачі</li>
+              <li>Модулі входів і виходів</li>
+            </ul>
+            <a href="https://www.chelmash.com.ua/shop/asps/" target="_blank" rel="noreferrer" class="text-link">Відкрити категорію <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-showcase">
+        <article class="product-tile wide reveal">
+          <img src="assets/varta-832.jpg" alt="ППКП Варта-1/832">
+          <div>
+            <span>ППКП</span>
+            <h3>Варта-1/832</h3>
+            <p>Контроль до 832 зон для масштабних систем.</p>
+          </div>
+        </article>
+        <article class="product-tile reveal">
+          <img src="assets/cv9.jpg" alt="Тепловий пожежний сповіщувач CV9">
+          <div>
+            <span>Сповіщувач</span>
+            <h3>CV9</h3>
+            <p>Теплове виявлення для складних умов.</p>
+          </div>
+        </article>
+        <article class="product-tile reveal">
+          <img src="assets/cv1515.jpg" alt="Комбінований сповіщувач CV1515">
+          <div>
+            <span>Сповіщувач</span>
+            <h3>CV1515</h3>
+            <p>Комбіноване адресне виявлення.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cycle section section-red">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow light"><span>05</span> Повний цикл</p>
+          <h2>Від креслення<br><em>до захищеного об'єкта.</em></h2>
+        </div>
+        <p>Ми контролюємо ключові етапи всередині компанії. Це скорочує час, спрощує сумісність і дає передбачуваний результат.</p>
+      </div>
+      <div class="cycle-track">
+        <article class="cycle-item reveal"><span>01</span><i></i><h3>Дослідження</h3><p>Аналіз нормативів, ризиків і вимог об'єкта.</p></article>
+        <article class="cycle-item reveal"><span>02</span><i></i><h3>Проєктування</h3><p>Схемотехніка, плати, корпуси та програмне забезпечення.</p></article>
+        <article class="cycle-item reveal"><span>03</span><i></i><h3>Виробництво</h3><p>Монтаж компонентів, складання та багаторівневий контроль.</p></article>
+        <article class="cycle-item reveal"><span>04</span><i></i><h3>Підтримка</h3><p>Документація, консультації та сервіс після запуску.</p></article>
+      </div>
+    </section>
+
+    <section class="company section" id="company">
+      <div class="company-media reveal">
+        <img src="assets/production.jpg" alt="Виробнича лінія Електронмаш">
+        <div class="media-caption"><span>Власне виробництво</span><strong>Чернівці / UA</strong></div>
+      </div>
+      <div class="company-copy reveal">
+        <p class="eyebrow"><span>06</span> Про компанію</p>
+        <h2>Інженерна школа,<br><em>що працює на безпеку.</em></h2>
+        <p class="large-copy">
+          СКБ «Електронмаш» створює професійне протипожежне обладнання з 1991 року.
+          Власні розробки, виробнича база та досвід експлуатації об'єднані в одну систему.
+        </p>
+        <div class="company-facts">
+          <div><strong>UA</strong><span>розробка й виробництво</span></div>
+          <div><strong>CE</strong><span>європейська сертифікація</span></div>
+          <div><strong>R&amp;D</strong><span>власне конструкторське бюро</span></div>
+        </div>
+        <a href="https://www.chelmash.com.ua/about-us/" target="_blank" rel="noreferrer" class="button button-dark">Історія компанії <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="export-story section section-dark">
+      <div class="export-copy reveal">
+        <p class="eyebrow"><span>07</span> Довіра без кордонів</p>
+        <h2>Українські рішення<br><em>на міжнародному ринку.</em></h2>
+        <p>Продукція сертифікована в Україні, Румунії та Узбекистані. Компанія представляє власні розробки на міжнародних галузевих подіях.</p>
+        <div class="cert-list">
+          <span>Україна <i>UA</i></span>
+          <span>Румунія <i>RO</i></span>
+          <span>Узбекистан <i>UZ</i></span>
+        </div>
+      </div>
+      <figure class="export-image reveal">
+        <img src="assets/feuertrutz.jpg" alt="Стенд Електронмаш на міжнародній виставці FeuerTrutz">
+        <figcaption>FeuerTrutz / міжнародна галузева виставка</figcaption>
+      </figure>
+    </section>
+
+    <section class="testimonial section">
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <blockquote class="reveal">
+        «Стабільна якість обладнання, надійність у роботі та здатність адаптувати систему під об'єкти різної складності».
+      </blockquote>
+      <div class="quote-meta reveal">
+        <span>З досвіду партнерів компанії</span>
+        <div class="quote-nav">
+          <button type="button" aria-label="Попередній відгук">←</button>
+          <span>01 / 03</span>
+          <button type="button" aria-label="Наступний відгук">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="documents section" id="documents">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>08</span> Документація</p>
+          <h2>Технічні дані.<br><em>Без зайвого пошуку.</em></h2>
+        </div>
+        <p>Сертифікати, паспорти, інструкції та програмне забезпечення в одному центрі.</p>
+      </div>
+
+      <div class="document-search reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        <input id="documentSearch" type="search" placeholder="Знайти документ або модель..." aria-label="Пошук документа">
+        <kbd>⌘ K</kbd>
+      </div>
+
+      <div class="document-list" id="documentList">
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="cv2000 паспорт адресна система">
+          <span class="doc-type">PDF</span><strong>CV2000 — технічний паспорт</strong><small>Адресні системи</small><i>2.4 MB</i><b>↓</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="cv1500 інструкція монтаж">
+          <span class="doc-type">PDF</span><strong>CV1500 — інструкція з монтажу</strong><small>Адресні системи</small><i>4.1 MB</i><b>↓</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="varta адрес сертифікат">
+          <span class="doc-type">PDF</span><strong>Варта-Адрес — сертифікат відповідності</strong><small>Сертифікати</small><i>1.8 MB</i><b>↓</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="програмне забезпечення моніторинг">
+          <span class="doc-type">ZIP</span><strong>Програмне забезпечення моніторингу</strong><small>Software</small><i>18.6 MB</i><b>↓</b>
+        </a>
+      </div>
+      <p class="no-documents" id="noDocuments">Нічого не знайдено. Спробуйте назву моделі.</p>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-grid" aria-hidden="true"></div>
+      <div class="contact-copy reveal">
+        <p class="eyebrow light"><span>09</span> Почнімо проєкт</p>
+        <h2>Безпека починається<br><em>з правильної системи.</em></h2>
+        <p>Опишіть об'єкт — інженер допоможе визначити конфігурацію та підготує рекомендації.</p>
+        <button class="button button-light open-consultation" type="button">Обговорити об'єкт <span>↗</span></button>
+      </div>
+      <div class="contact-data reveal">
+        <a href="tel:+380372581064"><small>Телефон</small><strong>(0372) 58 10 64</strong></a>
+        <a href="mailto:spau@chelmash.com.ua"><small>Email</small><strong>spau@chelmash.com.ua</strong></a>
+        <address><small>Адреса</small><strong>м. Чернівці, вул. Головна, 265 Б</strong></address>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-symbol"><img src="assets/logo.png" alt=""></span>
+        <span class="brand-copy"><strong>Електронмаш</strong><small>fire safety engineering</small></span>
+      </a>
+      <p>Професійні системи протипожежної безпеки українського виробництва.</p>
+      <div class="footer-links">
+        <a href="#solutions">Рішення</a>
+        <a href="#systems">Системи</a>
+        <a href="#products">Обладнання</a>
+        <a href="#company">Компанія</a>
+        <a href="#documents">Документація</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 СКБ «Електронмаш»</span>
+      <span>Концептуальний редизайн</span>
+      <a href="#top">Нагору ↑</a>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a href="tel:+380372581064" aria-label="Зателефонувати">
+      <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a15 15 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2C9.7 20.5 3.5 14.3 3 6a2 2 0 0 1 2-2Z"/></svg>
+    </a>
+    <button class="open-consultation" type="button">Консультація <span>↗</span></button>
+  </div>
+
+  <div class="modal" id="consultationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <p class="eyebrow"><span>Запит</span> Інженерна консультація</p>
+      <h2 id="modalTitle">Розкажіть про об'єкт</h2>
+      <p>Залиште контакти, щоб отримати первинну рекомендацію щодо системи.</p>
+      <form id="consultationForm">
+        <label><span>Ваше ім'я</span><input type="text" name="name" placeholder="Ім'я" required></label>
+        <label><span>Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
+        <label><span>Тип об'єкта</span>
+          <select name="object">
+            <option>Комерційний об'єкт</option>
+            <option>Житловий об'єкт</option>
+            <option>Промисловий об'єкт</option>
+            <option>Інше</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Надіслати запит <span>↗</span></button>
+        <small>Демонстраційна форма концепту. Дані нікуди не передаються.</small>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <span>✓</span><h3>Запит сформовано</h3><p>У робочій версії тут буде інтеграція з CRM або поштою.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal system-modal" id="systemModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="systemModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel system-modal-panel">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <p class="eyebrow"><span>Система</span> Детальний огляд</p>
+      <h2 id="systemModalTitle">CV2000</h2>
+      <p id="systemModalText"></p>
+      <div class="modal-specs" id="systemModalSpecs"></div>
+      <button class="button button-primary open-consultation modal-chain" type="button">Запросити специфікацію <span>↗</span></button>
+    </div>
+  </div>
+</body>
+</html>
