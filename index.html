@@ -35,6 +35,7 @@
       <a href="#systems">Системи</a>
       <a href="#products">Обладнання</a>
       <a href="#company">Компанія</a>
+      <a href="#academy">Відеоуроки</a>
       <a href="#documents">Документація</a>
     </nav>
 
@@ -55,7 +56,9 @@
       <a href="#systems">Системи</a>
       <a href="#products">Обладнання</a>
       <a href="#company">Компанія</a>
+      <a href="#academy">Відеоуроки</a>
       <a href="#documents">Документація</a>
+      <a href="#contacts">Контакти</a>
     </nav>
     <a class="mobile-phone" href="tel:+380372581064">(0372) 58 10 64</a>
   </div>
@@ -362,6 +365,23 @@
           </div>
         </article>
       </div>
+
+      <div class="product-directory reveal">
+        <div class="directory-heading">
+          <p class="mini-label">Повна структура каталогу</p>
+          <h3>Усі категорії продукції</h3>
+        </div>
+        <div class="directory-links">
+          <a href="https://www.chelmash.com.ua/shop/asps/" target="_blank" rel="noreferrer"><span>01</span>Адресні системи та компоненти <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/ppkp-bezaddress/" target="_blank" rel="noreferrer"><span>02</span>Безадресні приймально-контрольні прилади <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/ppkpiu/" target="_blank" rel="noreferrer"><span>03</span>Прилади контролю та управління <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/izv-bezaddress/" target="_blank" rel="noreferrer"><span>04</span>Безадресні пожежні сповіщувачі <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/vzryvozasita/" target="_blank" rel="noreferrer"><span>05</span>Вибухозахищене обладнання <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/sys_movl_opov/" target="_blank" rel="noreferrer"><span>06</span>Мовленнєве оповіщення <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/upptipon/" target="_blank" rel="noreferrer"><span>07</span>Моніторинг, диспетчеризація та комунікатори <b>↗</b></a>
+          <a href="https://www.chelmash.com.ua/shop/poslugi/" target="_blank" rel="noreferrer"><span>08</span>Новинки та послуги <b>↗</b></a>
+        </div>
+      </div>
     </section>
 
     <section class="cycle section section-red">
@@ -433,13 +453,62 @@
       </div>
     </section>
 
+    <section class="academy section section-dark" id="academy">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>08</span> Навчальний центр</p>
+          <h2>Відеоуроки<br><em>від виробника.</em></h2>
+        </div>
+        <p>Монтаж, проєктування, пусконалагодження та робота з програмним забезпеченням. Усі 19 уроків з офіційного плейлиста СКБ «Електронмаш».</p>
+      </div>
+
+      <div class="academy-feature reveal">
+        <div class="video-player">
+          <iframe
+            id="videoPlayer"
+            src="https://www.youtube-nocookie.com/embed/24DEFS9C7Cw"
+            title="Відеоурок СКБ Електронмаш"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-now">
+          <p class="mini-label">Зараз обрано</p>
+          <h3 id="currentVideoTitle">Варта-Адрес: програма «Проєктант»</h3>
+          <p id="currentVideoMeta">Проєктування / 34:51</p>
+          <a id="currentVideoLink" class="button button-primary" href="https://www.youtube.com/watch?v=24DEFS9C7Cw&amp;list=PLkSGUmuVD6lxo5mF92yFGJ8-odMpROZDw" target="_blank" rel="noreferrer">
+            Відкрити на YouTube <span>↗</span>
+          </a>
+          <a class="youtube-channel" href="https://www.youtube.com/channel/UCvtx3ded-5l4f3qsxQ6-snw/" target="_blank" rel="noreferrer">
+            <span class="youtube-icon">▶</span>
+            <span><small>Офіційний канал</small><strong>СКБ Електронмаш</strong></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="video-toolbar reveal">
+        <div class="video-filters" role="group" aria-label="Фільтр відеоуроків">
+          <button class="video-filter is-active" type="button" data-video-filter="all">Усі <span>19</span></button>
+          <button class="video-filter" type="button" data-video-filter="varta">Варта-Адрес <span>11</span></button>
+          <button class="video-filter" type="button" data-video-filter="cv1500">CV1500 <span>5</span></button>
+          <button class="video-filter" type="button" data-video-filter="other">Обладнання <span>3</span></button>
+        </div>
+        <a href="https://www.youtube.com/playlist?list=PLkSGUmuVD6lxo5mF92yFGJ8-odMpROZDw" target="_blank" rel="noreferrer" class="text-link">
+          Увесь плейлист <span>↗</span>
+        </a>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
     <section class="documents section" id="documents">
       <div class="section-heading split reveal">
         <div>
-          <p class="eyebrow"><span>08</span> Документація</p>
+          <p class="eyebrow"><span>09</span> Документація</p>
           <h2>Технічні дані.<br><em>Без зайвого пошуку.</em></h2>
         </div>
-        <p>Сертифікати, паспорти, інструкції та програмне забезпечення в одному центрі.</p>
+        <p>Офіційний каталог, інструкції для основних систем, сертифікати та декларації відповідності.</p>
       </div>
 
       <div class="document-search reveal">
@@ -449,34 +518,110 @@
       </div>
 
       <div class="document-list" id="documentList">
-        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="cv2000 паспорт адресна система">
-          <span class="doc-type">PDF</span><strong>CV2000 — технічний паспорт</strong><small>Адресні системи</small><i>2.4 MB</i><b>↓</b>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/images/PRODUCT/catalog2022.pdf" target="_blank" rel="noreferrer" data-search="каталог продукції обладнання pdf">
+          <span class="doc-type">PDF</span><strong>Повний каталог продукції</strong><small>Каталог обладнання</small><i>40 сторінок</i><b>↗</b>
         </a>
-        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="cv1500 інструкція монтаж">
-          <span class="doc-type">PDF</span><strong>CV1500 — інструкція з монтажу</strong><small>Адресні системи</small><i>4.1 MB</i><b>↓</b>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/documentation/cv1500_cv2000/" target="_blank" rel="noreferrer" data-search="cv1500 cv2000 документація інструкція монтаж">
+          <span class="doc-type">DOC</span><strong>CV1500 / CV2000</strong><small>Документація систем</small><i>Офіційний розділ</i><b>↗</b>
         </a>
-        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="varta адрес сертифікат">
-          <span class="doc-type">PDF</span><strong>Варта-Адрес — сертифікат відповідності</strong><small>Сертифікати</small><i>1.8 MB</i><b>↓</b>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/documentation/varta_address/" target="_blank" rel="noreferrer" data-search="варта адрес документація інструкція проектант моніторинг">
+          <span class="doc-type">DOC</span><strong>Варта-Адрес</strong><small>Документація системи</small><i>Офіційний розділ</i><b>↗</b>
         </a>
-        <a class="document-row reveal" href="https://www.chelmash.com.ua/" target="_blank" rel="noreferrer" data-search="програмне забезпечення моніторинг">
-          <span class="doc-type">ZIP</span><strong>Програмне забезпечення моніторингу</strong><small>Software</small><i>18.6 MB</i><b>↓</b>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/documentation/varta_1_832" target="_blank" rel="noreferrer" data-search="варта 1 832 документація безадресна система">
+          <span class="doc-type">DOC</span><strong>Варта-1/832</strong><small>Документація системи</small><i>Офіційний розділ</i><b>↗</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/sertificates/sert-ukr/" target="_blank" rel="noreferrer" data-search="сертифікати відповідності дснс україни">
+          <span class="doc-type">UA</span><strong>Сертифікати відповідності ДСНС України</strong><small>Сертифікація</small><i>Чинні документи</i><b>↗</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/sertificates/sert-exp/" target="_blank" rel="noreferrer" data-search="експорт сертифікати декларації відповідності">
+          <span class="doc-type">CE</span><strong>Експортні сертифікати та декларації</strong><small>Сертифікація</small><i>Експорт</i><b>↗</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/sertificates/sert-iso/" target="_blank" rel="noreferrer" data-search="сертифікати iso якість">
+          <span class="doc-type">ISO</span><strong>Сертифікати ISO</strong><small>Система якості</small><i>ISO 9001</i><b>↗</b>
+        </a>
+        <a class="document-row reveal" href="https://www.chelmash.com.ua/sertificates/dekl/" target="_blank" rel="noreferrer" data-search="декларації відповідності">
+          <span class="doc-type">DOC</span><strong>Декларації відповідності</strong><small>Сертифікація</small><i>Офіційний розділ</i><b>↗</b>
         </a>
       </div>
       <p class="no-documents" id="noDocuments">Нічого не знайдено. Спробуйте назву моделі.</p>
     </section>
 
+    <section class="support-directory section" id="contacts">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>10</span> Контакти відділів</p>
+          <h2>Одразу до<br><em>потрібного фахівця.</em></h2>
+        </div>
+        <p>Повний офіційний довідник СКБ «Електронмаш»: консультації, сервіс, керівництво та профільні служби.</p>
+      </div>
+
+      <div class="contact-directory">
+        <article class="department-card department-primary reveal">
+          <span class="department-index">01</span>
+          <p>Технічна консультація</p>
+          <a href="tel:+380954803194">(095) 48-03-194</a>
+          <a href="tel:+380971510081">(097) 15-10-081</a>
+          <a class="department-mail" href="mailto:consult@chelmash.com.ua">consult@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">02</span>
+          <p>Розвиток ринків, маркетинг та збут</p>
+          <a href="tel:+380992894223">(099) 289-42-23</a>
+          <a class="department-mail" href="mailto:orr@chelmash.com.ua">orr@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">03</span>
+          <p>Сервіс та ремонт</p>
+          <a href="tel:+380992894223">(099) 289-42-23</a>
+          <a class="department-mail" href="mailto:oms@chelmash.com.ua">oms@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">04</span>
+          <p>Лінійні сповіщувачі</p>
+          <a class="department-mail" href="mailto:lin@chelmash.com.ua">lin@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">05</span>
+          <p>Генеральний директор</p>
+          <a href="tel:+380372581064">(0372) 58-10-64</a>
+          <a class="department-mail" href="mailto:dir@chelmash.com.ua">dir@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">06</span>
+          <p>Заступник директора</p>
+          <a class="department-mail" href="mailto:zdk@chelmash.com.ua">zdk@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">07</span>
+          <p>Головний інженер</p>
+          <a class="department-mail" href="mailto:sen@chelmash.com.ua">sen@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">08</span>
+          <p>Юридична служба</p>
+          <a class="department-mail" href="mailto:law@chelmash.com.ua">law@chelmash.com.ua</a>
+        </article>
+        <article class="department-card reveal">
+          <span class="department-index">09</span>
+          <p>Відділ матеріально-технічного забезпечення</p>
+          <a class="department-mail" href="mailto:omto@chelmash.com.ua">omto@chelmash.com.ua</a>
+        </article>
+      </div>
+    </section>
+
     <section class="contact-section">
       <div class="contact-grid" aria-hidden="true"></div>
       <div class="contact-copy reveal">
-        <p class="eyebrow light"><span>09</span> Почнімо проєкт</p>
+        <p class="eyebrow light"><span>11</span> Приймальня та адреса</p>
         <h2>Безпека починається<br><em>з правильної системи.</em></h2>
-        <p>Опишіть об'єкт — інженер допоможе визначити конфігурацію та підготує рекомендації.</p>
+        <p>ТДВ «СКБ Електронмаш», 58018, Україна, м. Чернівці, вул. Головна, 265-Б.</p>
         <button class="button button-light open-consultation" type="button">Обговорити об'єкт <span>↗</span></button>
       </div>
       <div class="contact-data reveal">
-        <a href="tel:+380372581064"><small>Телефон</small><strong>(0372) 58 10 64</strong></a>
-        <a href="mailto:spau@chelmash.com.ua"><small>Email</small><strong>spau@chelmash.com.ua</strong></a>
-        <address><small>Адреса</small><strong>м. Чернівці, вул. Головна, 265 Б</strong></address>
+        <a href="tel:+380372581064"><small>Приймальня</small><strong>(0372) 58-10-64</strong></a>
+        <a href="mailto:spau@chelmash.com.ua"><small>Загальна пошта</small><strong>spau@chelmash.com.ua</strong></a>
+        <a href="https://maps.google.com/?q=Чернівці,+вул.+Головна,+265-Б" target="_blank" rel="noreferrer"><small>Маршрут</small><strong>Відкрити на мапі ↗</strong></a>
+        <a href="https://www.youtube.com/channel/UCvtx3ded-5l4f3qsxQ6-snw/" target="_blank" rel="noreferrer"><small>YouTube</small><strong>Офіційний канал ↗</strong></a>
       </div>
     </section>
   </main>
@@ -487,13 +632,22 @@
         <span class="brand-symbol"><img src="assets/logo.png" alt=""></span>
         <span class="brand-copy"><strong>Електронмаш</strong><small>fire safety engineering</small></span>
       </a>
-      <p>Професійні системи протипожежної безпеки українського виробництва.</p>
+      <div class="footer-contact">
+        <p>Професійні системи протипожежної безпеки українського виробництва.</p>
+        <a href="tel:+380372581064">(0372) 58-10-64</a>
+        <a href="mailto:spau@chelmash.com.ua">spau@chelmash.com.ua</a>
+      </div>
       <div class="footer-links">
         <a href="#solutions">Рішення</a>
         <a href="#systems">Системи</a>
         <a href="#products">Обладнання</a>
         <a href="#company">Компанія</a>
+        <a href="#academy">Відеоуроки</a>
         <a href="#documents">Документація</a>
+        <a href="#contacts">Контакти</a>
+        <a href="https://www.chelmash.com.ua/about/photovideo/" target="_blank" rel="noreferrer">Фото та відео ↗</a>
+        <a href="https://www.chelmash.com.ua/about/news" target="_blank" rel="noreferrer">Новини ↗</a>
+        <a href="https://www.chelmash.com.ua/dealers/" target="_blank" rel="noreferrer">Дилери ↗</a>
       </div>
     </div>
     <div class="footer-bottom">

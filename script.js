@@ -232,6 +232,70 @@ $$(".system-more").forEach(button => {
 
 $(".modal-chain").addEventListener("click", () => openModal(modal));
 
+const videoLessons = [
+  { id: "24DEFS9C7Cw", title: "Варта-Адрес: програма «Проєктант»", duration: "34:51", category: "varta", label: "Проєктування" },
+  { id: "c-MDJf9TOwQ", title: "Демонстрація роботи АСПС «Варта-Адрес» на стенді", duration: "14:50", category: "varta", label: "Демонстрація" },
+  { id: "xdgiKEysprg", title: "Коротка інструкція з монтажу «Варта-1/2»", duration: "4:54", category: "varta", label: "Монтаж" },
+  { id: "20Bo-Uo6uxQ", title: "Коротка інструкція з керування «Варта-1/2»", duration: "6:02", category: "varta", label: "Керування" },
+  { id: "4XmcAWeKgdU", title: "Монтаж і пусконалагодження «Варта-Адрес»", duration: "19:17", category: "varta", label: "Монтаж" },
+  { id: "-F8IHziXvj4", title: "Програмне проєктування АСПС «Варта-Адрес»", duration: "39:19", category: "varta", label: "Проєктування" },
+  { id: "FfgJqBLI0iU", title: "Поверхневий монтаж друкованих плат для ІПК", duration: "3:37", category: "other", label: "Виробництво" },
+  { id: "RKKZPREctxQ", title: "Адресна система «Варта-Адрес». Частина 1", duration: "33:33", category: "varta", label: "Огляд системи" },
+  { id: "h0Vvzfqo_fs", title: "Система адресної пожежної сигналізації «Варта-Адрес»", duration: "33:33", category: "varta", label: "Огляд системи" },
+  { id: "cz06tRglvX0", title: "Підключення адресного петльового шлейфа CV1500. Частина 2", duration: "20:11", category: "cv1500", label: "Підключення" },
+  { id: "Y4Frf9M__pA", title: "Підключення адресного петльового шлейфа CV1500", duration: "8:09", category: "cv1500", label: "Підключення" },
+  { id: "BKOdHcddNOk", title: "Монтаж адресного шлейфа CV1500", duration: "4:45", category: "cv1500", label: "Монтаж" },
+  { id: "MICROz9eYgs", title: "Пусконалагодження CV1500. Частина 1", duration: "8:48", category: "cv1500", label: "Налагодження" },
+  { id: "vq3cL6Q_FvU", title: "Пусконалагодження CV1500. Частина 2", duration: "6:54", category: "cv1500", label: "Налагодження" },
+  { id: "ZrsFahCxDOg", title: "Лінійний тепловий сповіщувач CV101-01", duration: "10:32", category: "other", label: "Обладнання" },
+  { id: "mmd7hQz-00o", title: "Лінійний тепловий сповіщувач CV101-01 (рос.)", duration: "10:25", category: "other", label: "Обладнання" },
+  { id: "FdvbWElJhxM", title: "Програмне забезпечення «Варта-Адрес Моніторинг»", duration: "2:59", category: "varta", label: "Моніторинг" },
+  { id: "PzvTLeEyaEE", title: "Монтаж і пусконалагодження «Варта-Адрес» — оновлено", duration: "17:54", category: "varta", label: "Монтаж" },
+  { id: "DSVjbBuxXjc", title: "Варта-Адрес: робота у програмі «Проєктант»", duration: "32:40", category: "varta", label: "Проєктування" }
+];
+
+const videoGrid = $("#videoGrid");
+const playlistId = "PLkSGUmuVD6lxo5mF92yFGJ8-odMpROZDw";
+
+videoGrid.innerHTML = videoLessons.map((video, index) => `
+  <button class="video-card${index === 0 ? " is-current" : ""}" type="button" data-video-id="${video.id}" data-video-category="${video.category}">
+    <span class="video-thumb">
+      <img src="https://i.ytimg.com/vi/${video.id}/hqdefault.jpg" alt="" loading="lazy">
+      <span class="video-play">▶</span>
+      <span class="video-duration">${video.duration}</span>
+    </span>
+    <span class="video-card-copy">
+      <small>${video.label} / ${String(index + 1).padStart(2, "0")}</small>
+      <strong>${video.title}</strong>
+    </span>
+  </button>
+`).join("");
+
+$$(".video-card").forEach((card, index) => {
+  card.addEventListener("click", () => {
+    const video = videoLessons[index];
+    $$(".video-card").forEach(item => item.classList.remove("is-current"));
+    card.classList.add("is-current");
+    $("#videoPlayer").src = `https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1`;
+    $("#currentVideoTitle").textContent = video.title;
+    $("#currentVideoMeta").textContent = `${video.label} / ${video.duration}`;
+    $("#currentVideoLink").href = `https://www.youtube.com/watch?v=${video.id}&list=${playlistId}&index=${index + 1}`;
+    $(".academy-feature").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+});
+
+$$(".video-filter").forEach(button => {
+  button.addEventListener("click", () => {
+    $$(".video-filter").forEach(item => item.classList.remove("is-active"));
+    button.classList.add("is-active");
+    const filter = button.dataset.videoFilter;
+    $$(".video-card").forEach(card => {
+      const visible = filter === "all" || card.dataset.videoCategory === filter;
+      card.classList.toggle("is-hidden", !visible);
+    });
+  });
+});
+
 const documentSearch = $("#documentSearch");
 documentSearch.addEventListener("input", () => {
   const query = documentSearch.value.toLowerCase().trim();
